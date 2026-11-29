@@ -2,7 +2,11 @@
 
 ### Overview
 
-The project contains the user interface to create VFX bundle files for Blackmagics Davinci Resolve or Fusion.
+The project contains the user interface to create VFX bundle files for Blackmagic's DaVinci Resolve or Fusion.
+
+### Latest Release
+
+[Download latest release](https://drfxbb.eofsl.com/)
 
 ### Dependencies
 
